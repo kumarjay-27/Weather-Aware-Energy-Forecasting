@@ -1,0 +1,37 @@
+{
+    "dataset_name": "Jaipur Historical Weather 2023-2025",
+    "source": "Open-Meteo Historical Weather API",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive",
+    "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "data_type": "historical_weather",
+    "energy_measurements_included": false,
+    "location": "Jaipur, Rajasthan, India",
+    "requested_coordinates": {
+        "latitude": 26.9124,
+        "longitude": 75.7873
+    },
+    "returned_coordinates": {
+        "latitude": 26.889278,
+        "longitude": 75.83149
+    },
+    "elevation_m": 431.0,
+    "timezone": "Asia/Kolkata",
+    "start_date": "2023-01-01",
+    "end_date": "2025-12-31",
+    "frequency": "hourly",
+    "records": 26304,
+    "columns": [
+        "timestamp",
+        "temperature_c",
+        "humidity_pct"
+    ],
+    "units": {
+        "temperature_c": "Celsius",
+        "humidity_pct": "Percent"
+    },
+    "downloaded_at_utc": "2026-12-17T07:03:04.948214+00:00",
+    "sha256": "edabd749456a8bb604b2bc3e79c5f36f714225bb7d9f9dd61a4e92d41a11df14",
+    "validation_status": "passed",
+    "attribution": "Weather data by Open-Meteo",
+    "license_review_status": "pending"
+}

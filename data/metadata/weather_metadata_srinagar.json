@@ -1,0 +1,41 @@
+{
+    "dataset_name": "Srinagar, Jammu and Kashmir, India Historical Weather 2023-2025",
+    "location_id": "srinagar",
+    "climate_zone": "alpine_valley",
+    "default_facility_id": "hostel-srinagar-01",
+    "source": "Open-Meteo Historical Weather API",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive",
+    "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "data_type": "historical_weather",
+    "energy_measurements_included": false,
+    "location": "Srinagar, Jammu and Kashmir, India",
+    "requested_coordinates": {
+        "latitude": 34.0837,
+        "longitude": 74.7973
+    },
+    "returned_coordinates": {
+        "latitude": 34.059753,
+        "longitude": 74.8125
+    },
+    "elevation_m": 1589.0,
+    "timezone": "Asia/Kolkata",
+    "start_date": "2023-01-01",
+    "end_date": "2025-12-31",
+    "frequency": "hourly",
+    "records": 26304,
+    "columns": [
+        "timestamp",
+        "temperature_c",
+        "humidity_pct"
+    ],
+    "units": {
+        "temperature_c": "Celsius",
+        "humidity_pct": "Percent"
+    },
+    "downloaded_at_utc": "2026-12-17T07:37:59.185996+00:00",
+    "sha256": "7c49e25d306b239a24828d46143a78dd30b6d8db48ba7dfcbfdf624540523c77",
+    "validation_status": "passed",
+    "attribution": "Weather data by Open-Meteo",
+    "license": "CC BY 4.0 (non-commercial free API tier)",
+    "license_review_status": "pending"
+}

@@ -1,0 +1,41 @@
+{
+    "dataset_name": "Mumbai, Maharashtra, India Historical Weather 2023-2025",
+    "location_id": "mumbai",
+    "climate_zone": "tropical_coastal",
+    "default_facility_id": "hostel-mumbai-01",
+    "source": "Open-Meteo Historical Weather API",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive",
+    "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "data_type": "historical_weather",
+    "energy_measurements_included": false,
+    "location": "Mumbai, Maharashtra, India",
+    "requested_coordinates": {
+        "latitude": 19.076,
+        "longitude": 72.8777
+    },
+    "returned_coordinates": {
+        "latitude": 19.086115,
+        "longitude": 72.85291
+    },
+    "elevation_m": 6.0,
+    "timezone": "Asia/Kolkata",
+    "start_date": "2023-01-01",
+    "end_date": "2025-12-31",
+    "frequency": "hourly",
+    "records": 26304,
+    "columns": [
+        "timestamp",
+        "temperature_c",
+        "humidity_pct"
+    ],
+    "units": {
+        "temperature_c": "Celsius",
+        "humidity_pct": "Percent"
+    },
+    "downloaded_at_utc": "2026-12-17T07:38:03.311103+00:00",
+    "sha256": "03ec1b6bc37d4d8229b0c1d5e36202729ed7a332bce8f0850ce70085e946249c",
+    "validation_status": "passed",
+    "attribution": "Weather data by Open-Meteo",
+    "license": "CC BY 4.0 (non-commercial free API tier)",
+    "license_review_status": "pending"
+}

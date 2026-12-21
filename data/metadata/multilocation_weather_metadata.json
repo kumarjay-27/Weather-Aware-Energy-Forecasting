@@ -1,0 +1,293 @@
+{
+    "dataset_name": "FrostGrid Multi-Location Historical Weather 2023-2025",
+    "source": "Open-Meteo Historical Weather API",
+    "period": {
+        "start_date": "2023-01-01",
+        "end_date": "2025-12-31"
+    },
+    "timezone": "Asia/Kolkata",
+    "requested_locations": [
+        "jaipur",
+        "new_delhi",
+        "shimla",
+        "srinagar",
+        "mumbai",
+        "bengaluru"
+    ],
+    "acquired_locations": [
+        "jaipur",
+        "new_delhi",
+        "shimla",
+        "srinagar",
+        "mumbai",
+        "bengaluru"
+    ],
+    "failed_locations": {},
+    "total_records": 157824,
+    "locations": {
+        "jaipur": {
+            "dataset_name": "Jaipur Historical Weather 2023-2025",
+            "source": "Open-Meteo Historical Weather API",
+            "source_url": "https://archive-api.open-meteo.com/v1/archive",
+            "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+            "data_type": "historical_weather",
+            "energy_measurements_included": false,
+            "location": "Jaipur, Rajasthan, India",
+            "requested_coordinates": {
+                "latitude": 26.9124,
+                "longitude": 75.7873
+            },
+            "returned_coordinates": {
+                "latitude": 26.889278,
+                "longitude": 75.83149
+            },
+            "elevation_m": 431.0,
+            "timezone": "Asia/Kolkata",
+            "start_date": "2023-01-01",
+            "end_date": "2025-12-31",
+            "frequency": "hourly",
+            "records": 26304,
+            "columns": [
+                "timestamp",
+                "temperature_c",
+                "humidity_pct"
+            ],
+            "units": {
+                "temperature_c": "Celsius",
+                "humidity_pct": "Percent"
+            },
+            "downloaded_at_utc": "2026-12-17T07:03:04.948214+00:00",
+            "sha256": "edabd749456a8bb604b2bc3e79c5f36f714225bb7d9f9dd61a4e92d41a11df14",
+            "validation_status": "passed",
+            "attribution": "Weather data by Open-Meteo",
+            "license_review_status": "pending",
+            "location_id": "jaipur",
+            "climate_zone": "semi_arid_composite",
+            "default_facility_id": "hostel-01",
+            "raw_file": "data/raw/jaipur_weather_2023_2025.csv",
+            "metadata_file": "data/metadata/weather_metadata.json",
+            "cache_reused": true
+        },
+        "new_delhi": {
+            "dataset_name": "New Delhi, Delhi, India Historical Weather 2023-2025",
+            "location_id": "new_delhi",
+            "climate_zone": "humid_subtropical",
+            "default_facility_id": "hostel-delhi-01",
+            "source": "Open-Meteo Historical Weather API",
+            "source_url": "https://archive-api.open-meteo.com/v1/archive",
+            "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+            "data_type": "historical_weather",
+            "energy_measurements_included": false,
+            "location": "New Delhi, Delhi, India",
+            "requested_coordinates": {
+                "latitude": 28.6139,
+                "longitude": 77.209
+            },
+            "returned_coordinates": {
+                "latitude": 28.576448,
+                "longitude": 77.18678
+            },
+            "elevation_m": 214.0,
+            "timezone": "Asia/Kolkata",
+            "start_date": "2023-01-01",
+            "end_date": "2025-12-31",
+            "frequency": "hourly",
+            "records": 26304,
+            "columns": [
+                "timestamp",
+                "temperature_c",
+                "humidity_pct"
+            ],
+            "units": {
+                "temperature_c": "Celsius",
+                "humidity_pct": "Percent"
+            },
+            "downloaded_at_utc": "2026-12-17T07:37:48.043287+00:00",
+            "sha256": "cca17de5229f43e73c2e7764b1108843adba28d20aa9733778219e69ee84fc43",
+            "validation_status": "passed",
+            "attribution": "Weather data by Open-Meteo",
+            "license": "CC BY 4.0 (non-commercial free API tier)",
+            "license_review_status": "pending",
+            "raw_file": "data/raw/new_delhi_weather_2023_2025.csv",
+            "metadata_file": "data/metadata/weather_metadata_new_delhi.json",
+            "cache_reused": false
+        },
+        "shimla": {
+            "dataset_name": "Shimla, Himachal Pradesh, India Historical Weather 2023-2025",
+            "location_id": "shimla",
+            "climate_zone": "himalayan_temperate",
+            "default_facility_id": "hostel-shimla-01",
+            "source": "Open-Meteo Historical Weather API",
+            "source_url": "https://archive-api.open-meteo.com/v1/archive",
+            "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+            "data_type": "historical_weather",
+            "energy_measurements_included": false,
+            "location": "Shimla, Himachal Pradesh, India",
+            "requested_coordinates": {
+                "latitude": 31.1048,
+                "longitude": 77.1734
+            },
+            "returned_coordinates": {
+                "latitude": 31.107204,
+                "longitude": 77.17339
+            },
+            "elevation_m": 2195.0,
+            "timezone": "Asia/Kolkata",
+            "start_date": "2023-01-01",
+            "end_date": "2025-12-31",
+            "frequency": "hourly",
+            "records": 26304,
+            "columns": [
+                "timestamp",
+                "temperature_c",
+                "humidity_pct"
+            ],
+            "units": {
+                "temperature_c": "Celsius",
+                "humidity_pct": "Percent"
+            },
+            "downloaded_at_utc": "2026-12-17T07:37:52.225269+00:00",
+            "sha256": "ca65f659d09dfdff40cb16a7aa1245e6e695b7a27906cb4896e0e5342579e155",
+            "validation_status": "passed",
+            "attribution": "Weather data by Open-Meteo",
+            "license": "CC BY 4.0 (non-commercial free API tier)",
+            "license_review_status": "pending",
+            "raw_file": "data/raw/shimla_weather_2023_2025.csv",
+            "metadata_file": "data/metadata/weather_metadata_shimla.json",
+            "cache_reused": false
+        },
+        "srinagar": {
+            "dataset_name": "Srinagar, Jammu and Kashmir, India Historical Weather 2023-2025",
+            "location_id": "srinagar",
+            "climate_zone": "alpine_valley",
+            "default_facility_id": "hostel-srinagar-01",
+            "source": "Open-Meteo Historical Weather API",
+            "source_url": "https://archive-api.open-meteo.com/v1/archive",
+            "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+            "data_type": "historical_weather",
+            "energy_measurements_included": false,
+            "location": "Srinagar, Jammu and Kashmir, India",
+            "requested_coordinates": {
+                "latitude": 34.0837,
+                "longitude": 74.7973
+            },
+            "returned_coordinates": {
+                "latitude": 34.059753,
+                "longitude": 74.8125
+            },
+            "elevation_m": 1589.0,
+            "timezone": "Asia/Kolkata",
+            "start_date": "2023-01-01",
+            "end_date": "2025-12-31",
+            "frequency": "hourly",
+            "records": 26304,
+            "columns": [
+                "timestamp",
+                "temperature_c",
+                "humidity_pct"
+            ],
+            "units": {
+                "temperature_c": "Celsius",
+                "humidity_pct": "Percent"
+            },
+            "downloaded_at_utc": "2026-12-17T07:37:59.185996+00:00",
+            "sha256": "7c49e25d306b239a24828d46143a78dd30b6d8db48ba7dfcbfdf624540523c77",
+            "validation_status": "passed",
+            "attribution": "Weather data by Open-Meteo",
+            "license": "CC BY 4.0 (non-commercial free API tier)",
+            "license_review_status": "pending",
+            "raw_file": "data/raw/srinagar_weather_2023_2025.csv",
+            "metadata_file": "data/metadata/weather_metadata_srinagar.json",
+            "cache_reused": false
+        },
+        "mumbai": {
+            "dataset_name": "Mumbai, Maharashtra, India Historical Weather 2023-2025",
+            "location_id": "mumbai",
+            "climate_zone": "tropical_coastal",
+            "default_facility_id": "hostel-mumbai-01",
+            "source": "Open-Meteo Historical Weather API",
+            "source_url": "https://archive-api.open-meteo.com/v1/archive",
+            "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+            "data_type": "historical_weather",
+            "energy_measurements_included": false,
+            "location": "Mumbai, Maharashtra, India",
+            "requested_coordinates": {
+                "latitude": 19.076,
+                "longitude": 72.8777
+            },
+            "returned_coordinates": {
+                "latitude": 19.086115,
+                "longitude": 72.85291
+            },
+            "elevation_m": 6.0,
+            "timezone": "Asia/Kolkata",
+            "start_date": "2023-01-01",
+            "end_date": "2025-12-31",
+            "frequency": "hourly",
+            "records": 26304,
+            "columns": [
+                "timestamp",
+                "temperature_c",
+                "humidity_pct"
+            ],
+            "units": {
+                "temperature_c": "Celsius",
+                "humidity_pct": "Percent"
+            },
+            "downloaded_at_utc": "2026-12-17T07:38:03.311103+00:00",
+            "sha256": "03ec1b6bc37d4d8229b0c1d5e36202729ed7a332bce8f0850ce70085e946249c",
+            "validation_status": "passed",
+            "attribution": "Weather data by Open-Meteo",
+            "license": "CC BY 4.0 (non-commercial free API tier)",
+            "license_review_status": "pending",
+            "raw_file": "data/raw/mumbai_weather_2023_2025.csv",
+            "metadata_file": "data/metadata/weather_metadata_mumbai.json",
+            "cache_reused": false
+        },
+        "bengaluru": {
+            "dataset_name": "Bengaluru, Karnataka, India Historical Weather 2023-2025",
+            "location_id": "bengaluru",
+            "climate_zone": "moderate_plateau",
+            "default_facility_id": "hostel-bengaluru-01",
+            "source": "Open-Meteo Historical Weather API",
+            "source_url": "https://archive-api.open-meteo.com/v1/archive",
+            "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+            "data_type": "historical_weather",
+            "energy_measurements_included": false,
+            "location": "Bengaluru, Karnataka, India",
+            "requested_coordinates": {
+                "latitude": 12.9716,
+                "longitude": 77.5946
+            },
+            "returned_coordinates": {
+                "latitude": 12.970123,
+                "longitude": 77.56364
+            },
+            "elevation_m": 910.0,
+            "timezone": "Asia/Kolkata",
+            "start_date": "2023-01-01",
+            "end_date": "2025-12-31",
+            "frequency": "hourly",
+            "records": 26304,
+            "columns": [
+                "timestamp",
+                "temperature_c",
+                "humidity_pct"
+            ],
+            "units": {
+                "temperature_c": "Celsius",
+                "humidity_pct": "Percent"
+            },
+            "downloaded_at_utc": "2026-12-17T07:38:07.396688+00:00",
+            "sha256": "28793fc256bace6d895334b425f0d57c12cc36437cfbd19cbf60147448d40dce",
+            "validation_status": "passed",
+            "attribution": "Weather data by Open-Meteo",
+            "license": "CC BY 4.0 (non-commercial free API tier)",
+            "license_review_status": "pending",
+            "raw_file": "data/raw/bengaluru_weather_2023_2025.csv",
+            "metadata_file": "data/metadata/weather_metadata_bengaluru.json",
+            "cache_reused": false
+        }
+    },
+    "updated_at_utc": "2026-12-17T07:38:07.397688+00:00"
+}

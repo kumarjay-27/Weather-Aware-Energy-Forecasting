@@ -1,0 +1,141 @@
+{
+    "model_name": "FrostGridMultiRegionRandomForest",
+    "model_type": "RandomForestRegressor",
+    "model_version": "1.0.0-multiregion",
+    "target_column": "actual_baseline_kw",
+    "feature_columns": [
+        "temperature_c",
+        "humidity_pct",
+        "heating_degree",
+        "cooling_degree",
+        "hour",
+        "day_of_week",
+        "month",
+        "is_weekend",
+        "hour_sin",
+        "hour_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "month_sin",
+        "month_cos",
+        "demand_lag_1",
+        "demand_lag_24",
+        "demand_lag_48",
+        "demand_lag_168",
+        "demand_roll_mean_3",
+        "demand_roll_std_3",
+        "demand_roll_mean_6",
+        "demand_roll_std_6",
+        "demand_roll_mean_24",
+        "demand_roll_std_24",
+        "latitude",
+        "longitude",
+        "elevation_m"
+    ],
+    "feature_count": 27,
+    "training_locations": [
+        "jaipur",
+        "new_delhi",
+        "shimla",
+        "srinagar",
+        "mumbai",
+        "bengaluru"
+    ],
+    "excluded_locations": [],
+    "random_seed": 42,
+    "hyperparameters": {
+        "n_estimators": 60,
+        "max_depth": 14,
+        "min_samples_leaf": 4,
+        "max_features": 0.7
+    },
+    "validation_selection_candidates": [
+        {
+            "params": {
+                "n_estimators": 60,
+                "max_depth": 12,
+                "min_samples_leaf": 5,
+                "max_features": 0.7
+            },
+            "val_select_24h_mae_kw": 1.602
+        },
+        {
+            "params": {
+                "n_estimators": 60,
+                "max_depth": 14,
+                "min_samples_leaf": 4,
+                "max_features": 0.7
+            },
+            "val_select_24h_mae_kw": 1.4643
+        }
+    ],
+    "train_supervised_rows": 109464,
+    "splits_per_location": {
+        "jaipur": {
+            "total_rows": 26304,
+            "train_end": "2025-02-06 03:00:00+05:30",
+            "val_select_end": "2025-04-29 07:00:00+05:30",
+            "val_end": "2025-07-20 12:00:00+05:30",
+            "test_end": "2025-12-31 23:00:00+05:30"
+        },
+        "new_delhi": {
+            "total_rows": 26304,
+            "train_end": "2025-02-06 03:00:00+05:30",
+            "val_select_end": "2025-04-29 07:00:00+05:30",
+            "val_end": "2025-07-20 12:00:00+05:30",
+            "test_end": "2025-12-31 23:00:00+05:30"
+        },
+        "shimla": {
+            "total_rows": 26304,
+            "train_end": "2025-02-06 03:00:00+05:30",
+            "val_select_end": "2025-04-29 07:00:00+05:30",
+            "val_end": "2025-07-20 12:00:00+05:30",
+            "test_end": "2025-12-31 23:00:00+05:30"
+        },
+        "srinagar": {
+            "total_rows": 26304,
+            "train_end": "2025-02-06 03:00:00+05:30",
+            "val_select_end": "2025-04-29 07:00:00+05:30",
+            "val_end": "2025-07-20 12:00:00+05:30",
+            "test_end": "2025-12-31 23:00:00+05:30"
+        },
+        "mumbai": {
+            "total_rows": 26304,
+            "train_end": "2025-02-06 03:00:00+05:30",
+            "val_select_end": "2025-04-29 07:00:00+05:30",
+            "val_end": "2025-07-20 12:00:00+05:30",
+            "test_end": "2025-12-31 23:00:00+05:30"
+        },
+        "bengaluru": {
+            "total_rows": 26304,
+            "train_end": "2025-02-06 03:00:00+05:30",
+            "val_select_end": "2025-04-29 07:00:00+05:30",
+            "val_end": "2025-07-20 12:00:00+05:30",
+            "test_end": "2025-12-31 23:00:00+05:30"
+        }
+    },
+    "dataset_provenance": {
+        "dataset_name": "FrostGrid Multi-Region Synthetic Hostel Demand 2023-2025",
+        "is_synthetic": true,
+        "dataset_sha256": "dbfeca6f83450dcfb5f6b6bb21e30428541e543a40fe38ea2c2062ff83eb817e",
+        "source_weather_sha256": "a33140964c7419502bce8e09c9bec092b8fb706ca3648b1ac8b06a9418d2b6e2"
+    },
+    "training_duration_seconds": 56.96,
+    "single_24h_inference_latency_ms": 342.8,
+    "memory_profile": {
+        "process_rss_before_mb": 145.73,
+        "process_rss_after_mb": 389.96,
+        "tracemalloc_peak_mb": 223.58
+    },
+    "artifact_path": "ml/artifacts/multiregion_rf_model.joblib",
+    "artifact_size_bytes": 14028225,
+    "artifact_size_mb": 13.378,
+    "trained_at_utc": "2026-12-17T07:56:29.484191+00:00",
+    "library_versions": {
+        "python": "3.12.6",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scikit_learn": "1.10.0",
+        "joblib": "1.6.0"
+    }
+}

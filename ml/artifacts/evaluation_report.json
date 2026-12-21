@@ -1,0 +1,102 @@
+{
+    "model_version": "1.0.0",
+    "evaluated_at_utc": "2026-12-17T07:42:32.962533+00:00",
+    "conditional_on_perfect_weather_information": true,
+    "weather_condition_note": "Primary test metrics use realised historical Open-Meteo weather over each 24h horizon and therefore reflect performance conditional on accurate weather forecasts; see weather_forecast_sensitivity for noisy NWP.",
+    "dataset_sha256": "4a877769d749e514730f5aff425ee8d6b02e7b3c6d15c8e0675045f304857db5",
+    "test_period": {
+        "start": "2025-07-20 13:00:00+05:30",
+        "end": "2025-12-31 23:00:00+05:30",
+        "rolling_origin_count": 654,
+        "stride_hours": 6,
+        "total_slot_predictions": 15696
+    },
+    "random_forest": {
+        "sample_count": 15696,
+        "mae_kw": 1.2427,
+        "rmse_kw": 1.6995,
+        "wape": 0.0629,
+        "mean_bias_kw": 0.0316,
+        "winter_sample_count": 2920,
+        "winter_mae_kw": 1.1472,
+        "winter_rmse_kw": 1.5495,
+        "summer_sample_count": 0,
+        "summer_mae_kw": null,
+        "summer_rmse_kw": null,
+        "high_demand_threshold_kw": 26.223,
+        "high_demand_mae_kw": 1.6393,
+        "high_demand_rmse_kw": 2.4157,
+        "high_demand_bias_kw": -1.1831,
+        "peak_load_threshold_kw": 28.014,
+        "peak_load_mae_kw": 1.8152,
+        "peak_load_mean_underprediction_kw": 1.6662,
+        "peak_load_underprediction_rate": 0.8052,
+        "uncertainty_margin_kw": 2.6766,
+        "empirical_uncertainty_coverage": 0.9646
+    },
+    "seasonal_naive": {
+        "sample_count": 15696,
+        "mae_kw": 2.0896,
+        "rmse_kw": 2.8512,
+        "wape": 0.1057,
+        "mean_bias_kw": -0.001,
+        "winter_sample_count": 2920,
+        "winter_mae_kw": 2.1654,
+        "winter_rmse_kw": 2.794,
+        "summer_sample_count": 0,
+        "summer_mae_kw": null,
+        "summer_rmse_kw": null,
+        "high_demand_threshold_kw": 26.223,
+        "high_demand_mae_kw": 2.4371,
+        "high_demand_rmse_kw": 3.2699,
+        "high_demand_bias_kw": -1.1996,
+        "peak_load_threshold_kw": 28.014,
+        "peak_load_mae_kw": 2.4591,
+        "peak_load_mean_underprediction_kw": 1.9614,
+        "peak_load_underprediction_rate": 0.7142,
+        "uncertainty_margin_kw": 5.6228,
+        "empirical_uncertainty_coverage": 0.9779
+    },
+    "comparison": {
+        "rf_outperforms_seasonal_naive_mae": true,
+        "mae_improvement_pct": 40.53
+    },
+    "weather_forecast_sensitivity": [
+        {
+            "scenario": "perfect_realised_weather",
+            "temp_noise_std_c": 0.0,
+            "humidity_noise_std_pct": 0.0,
+            "mae_kw": 1.2427,
+            "rmse_kw": 1.6995
+        },
+        {
+            "scenario": "low_weather_noise",
+            "temp_noise_std_c": 1.0,
+            "humidity_noise_std_pct": 5.0,
+            "mae_kw": 1.3285,
+            "rmse_kw": 1.8004
+        },
+        {
+            "scenario": "moderate_weather_noise",
+            "temp_noise_std_c": 2.0,
+            "humidity_noise_std_pct": 8.0,
+            "mae_kw": 1.4725,
+            "rmse_kw": 1.9632
+        },
+        {
+            "scenario": "high_weather_noise",
+            "temp_noise_std_c": 3.0,
+            "humidity_noise_std_pct": 12.0,
+            "mae_kw": 1.6588,
+            "rmse_kw": 2.1927
+        }
+    ],
+    "plots": [
+        "ml/artifacts/plots/actual_vs_predicted.png",
+        "ml/artifacts/plots/forecast_errors.png",
+        "ml/artifacts/plots/rf_vs_seasonal_naive.png",
+        "ml/artifacts/plots/winter_forecasting_performance.png",
+        "ml/artifacts/plots/peak_load_prediction.png",
+        "ml/artifacts/plots/uncertainty_coverage.png"
+    ]
+}

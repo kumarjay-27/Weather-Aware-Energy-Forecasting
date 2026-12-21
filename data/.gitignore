@@ -1,0 +1,14 @@
+
+@'
+
+# Allow reproducible forecasting datasets
+!raw/
+!raw/*.csv
+!processed/
+!processed/*.csv
+!processed/scenarios/
+!processed/scenarios/*.json
+!metadata/
+!metadata/*.json
+
+'@ | Add-Content -Path "data/.gitignore"

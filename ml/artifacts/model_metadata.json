@@ -1,0 +1,100 @@
+{
+    "model_name": "FrostGridBaselineRandomForest",
+    "model_type": "RandomForestRegressor",
+    "model_version": "1.0.0",
+    "target_column": "actual_baseline_kw",
+    "feature_columns": [
+        "temperature_c",
+        "humidity_pct",
+        "heating_degree",
+        "cooling_degree",
+        "hour",
+        "day_of_week",
+        "month",
+        "is_weekend",
+        "hour_sin",
+        "hour_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "month_sin",
+        "month_cos",
+        "demand_lag_1",
+        "demand_lag_24",
+        "demand_lag_48",
+        "demand_lag_168",
+        "demand_roll_mean_3",
+        "demand_roll_std_3",
+        "demand_roll_mean_6",
+        "demand_roll_std_6",
+        "demand_roll_mean_24",
+        "demand_roll_std_24"
+    ],
+    "feature_count": 24,
+    "random_seed": 42,
+    "hyperparameters": {
+        "n_estimators": 80,
+        "max_depth": 14,
+        "min_samples_leaf": 4,
+        "max_features": "sqrt"
+    },
+    "validation_selection_candidates": [
+        {
+            "params": {
+                "n_estimators": 80,
+                "max_depth": 10,
+                "min_samples_leaf": 5,
+                "max_features": 0.8
+            },
+            "val_select_24h_mae_kw": 1.4999
+        },
+        {
+            "params": {
+                "n_estimators": 80,
+                "max_depth": 12,
+                "min_samples_leaf": 5,
+                "max_features": 0.8
+            },
+            "val_select_24h_mae_kw": 1.3993
+        },
+        {
+            "params": {
+                "n_estimators": 80,
+                "max_depth": 14,
+                "min_samples_leaf": 4,
+                "max_features": "sqrt"
+            },
+            "val_select_24h_mae_kw": 1.345
+        }
+    ],
+    "splits": {
+        "total_records": 26304,
+        "train_raw_rows": 18412,
+        "train_supervised_rows": 18244,
+        "train_start": "2023-01-08 00:00:00+05:30",
+        "train_end": "2025-02-06 03:00:00+05:30",
+        "val_select_start": "2025-02-06 04:00:00+05:30",
+        "val_select_end": "2025-04-29 07:00:00+05:30",
+        "val_calib_start": "2025-04-29 08:00:00+05:30",
+        "val_calib_end": "2025-07-20 12:00:00+05:30",
+        "test_start": "2025-07-20 13:00:00+05:30",
+        "test_end": "2025-12-31 23:00:00+05:30"
+    },
+    "dataset_provenance": {
+        "dataset_name": "FrostGrid Synthetic Hostel Demand 2023-2025",
+        "is_synthetic": true,
+        "dataset_sha256": "4a877769d749e514730f5aff425ee8d6b02e7b3c6d15c8e0675045f304857db5",
+        "source_weather_sha256": "d074d8b72ffdfdc90e3aaf2189fed258a0261ed209eb8c3e90a17a8713db4243"
+    },
+    "training_duration_seconds": 9.68,
+    "artifact_path": "ml/artifacts/baseline_rf_model.joblib",
+    "artifact_size_bytes": 6731257,
+    "artifact_size_mb": 6.419,
+    "trained_at_utc": "2026-12-17T07:52:18.985013+00:00",
+    "library_versions": {
+        "python": "3.12.6",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scikit_learn": "1.10.0",
+        "joblib": "1.6.0"
+    }
+}

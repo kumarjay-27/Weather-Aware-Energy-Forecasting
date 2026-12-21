@@ -1,0 +1,41 @@
+{
+    "dataset_name": "Bengaluru, Karnataka, India Historical Weather 2023-2025",
+    "location_id": "bengaluru",
+    "climate_zone": "moderate_plateau",
+    "default_facility_id": "hostel-bengaluru-01",
+    "source": "Open-Meteo Historical Weather API",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive",
+    "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "data_type": "historical_weather",
+    "energy_measurements_included": false,
+    "location": "Bengaluru, Karnataka, India",
+    "requested_coordinates": {
+        "latitude": 12.9716,
+        "longitude": 77.5946
+    },
+    "returned_coordinates": {
+        "latitude": 12.970123,
+        "longitude": 77.56364
+    },
+    "elevation_m": 910.0,
+    "timezone": "Asia/Kolkata",
+    "start_date": "2023-01-01",
+    "end_date": "2025-12-31",
+    "frequency": "hourly",
+    "records": 26304,
+    "columns": [
+        "timestamp",
+        "temperature_c",
+        "humidity_pct"
+    ],
+    "units": {
+        "temperature_c": "Celsius",
+        "humidity_pct": "Percent"
+    },
+    "downloaded_at_utc": "2026-12-17T07:38:07.396688+00:00",
+    "sha256": "28793fc256bace6d895334b425f0d57c12cc36437cfbd19cbf60147448d40dce",
+    "validation_status": "passed",
+    "attribution": "Weather data by Open-Meteo",
+    "license": "CC BY 4.0 (non-commercial free API tier)",
+    "license_review_status": "pending"
+}

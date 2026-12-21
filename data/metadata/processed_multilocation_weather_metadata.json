@@ -1,0 +1,102 @@
+{
+    "dataset_name": "FrostGrid Multi-Location Processed Weather 2023-2025",
+    "data_type": "multilocation_weather_features",
+    "locations": [
+        "jaipur",
+        "new_delhi",
+        "shimla",
+        "srinagar",
+        "mumbai",
+        "bengaluru"
+    ],
+    "location_count": 6,
+    "records": 157824,
+    "feature_count": 22,
+    "columns": [
+        "timestamp",
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "day_of_week",
+        "month",
+        "day_of_year",
+        "is_weekend",
+        "season",
+        "heating_degree",
+        "cooling_degree",
+        "hour_sin",
+        "hour_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "month_sin",
+        "month_cos",
+        "location_id",
+        "climate_zone",
+        "latitude",
+        "longitude",
+        "elevation_m"
+    ],
+    "processed_sha256": "a33140964c7419502bce8e09c9bec092b8fb706ca3648b1ac8b06a9418d2b6e2",
+    "timezone": "Asia/Kolkata",
+    "heating_balance_temp_c": 18.0,
+    "cooling_balance_temp_c": 24.0,
+    "per_location": {
+        "jaipur": {
+            "source_sha256": "edabd749456a8bb604b2bc3e79c5f36f714225bb7d9f9dd61a4e92d41a11df14",
+            "records": 26304,
+            "temp_min_c": 3.0,
+            "temp_mean_c": 24.7,
+            "temp_max_c": 46.4,
+            "humidity_mean_pct": 55.4,
+            "elevation_m": 431.0
+        },
+        "new_delhi": {
+            "source_sha256": "cca17de5229f43e73c2e7764b1108843adba28d20aa9733778219e69ee84fc43",
+            "records": 26304,
+            "temp_min_c": 3.3,
+            "temp_mean_c": 24.83,
+            "temp_max_c": 46.1,
+            "humidity_mean_pct": 61.66,
+            "elevation_m": 214.0
+        },
+        "shimla": {
+            "source_sha256": "ca65f659d09dfdff40cb16a7aa1245e6e695b7a27906cb4896e0e5342579e155",
+            "records": 26304,
+            "temp_min_c": -7.6,
+            "temp_mean_c": 11.54,
+            "temp_max_c": 29.6,
+            "humidity_mean_pct": 67.45,
+            "elevation_m": 2195.0
+        },
+        "srinagar": {
+            "source_sha256": "7c49e25d306b239a24828d46143a78dd30b6d8db48ba7dfcbfdf624540523c77",
+            "records": 26304,
+            "temp_min_c": -15.3,
+            "temp_mean_c": 11.78,
+            "temp_max_c": 36.5,
+            "humidity_mean_pct": 67.09,
+            "elevation_m": 1589.0
+        },
+        "mumbai": {
+            "source_sha256": "03ec1b6bc37d4d8229b0c1d5e36202729ed7a332bce8f0850ce70085e946249c",
+            "records": 26304,
+            "temp_min_c": 14.7,
+            "temp_mean_c": 27.28,
+            "temp_max_c": 41.4,
+            "humidity_mean_pct": 70.24,
+            "elevation_m": 6.0
+        },
+        "bengaluru": {
+            "source_sha256": "28793fc256bace6d895334b425f0d57c12cc36437cfbd19cbf60147448d40dce",
+            "records": 26304,
+            "temp_min_c": 11.9,
+            "temp_mean_c": 23.58,
+            "temp_max_c": 39.4,
+            "humidity_mean_pct": 68.84,
+            "elevation_m": 910.0
+        }
+    },
+    "processed_at_utc": "2026-12-17T07:46:34.055413+00:00",
+    "validation_status": "passed",
+    "energy_measurements_included": false
+}

@@ -1,0 +1,41 @@
+{
+    "dataset_name": "Shimla, Himachal Pradesh, India Historical Weather 2023-2025",
+    "location_id": "shimla",
+    "climate_zone": "himalayan_temperate",
+    "default_facility_id": "hostel-shimla-01",
+    "source": "Open-Meteo Historical Weather API",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive",
+    "documentation_url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "data_type": "historical_weather",
+    "energy_measurements_included": false,
+    "location": "Shimla, Himachal Pradesh, India",
+    "requested_coordinates": {
+        "latitude": 31.1048,
+        "longitude": 77.1734
+    },
+    "returned_coordinates": {
+        "latitude": 31.107204,
+        "longitude": 77.17339
+    },
+    "elevation_m": 2195.0,
+    "timezone": "Asia/Kolkata",
+    "start_date": "2023-01-01",
+    "end_date": "2025-12-31",
+    "frequency": "hourly",
+    "records": 26304,
+    "columns": [
+        "timestamp",
+        "temperature_c",
+        "humidity_pct"
+    ],
+    "units": {
+        "temperature_c": "Celsius",
+        "humidity_pct": "Percent"
+    },
+    "downloaded_at_utc": "2026-12-17T07:37:52.225269+00:00",
+    "sha256": "ca65f659d09dfdff40cb16a7aa1245e6e695b7a27906cb4896e0e5342579e155",
+    "validation_status": "passed",
+    "attribution": "Weather data by Open-Meteo",
+    "license": "CC BY 4.0 (non-commercial free API tier)",
+    "license_review_status": "pending"
+}

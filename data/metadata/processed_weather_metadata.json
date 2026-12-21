@@ -1,0 +1,56 @@
+{
+    "dataset_name": "FrostGrid Processed Weather",
+    "data_type": "weather_features",
+    "source_dataset": "Jaipur Historical Weather 2023-2025",
+    "source_sha256": "edabd749456a8bb604b2bc3e79c5f36f714225bb7d9f9dd61a4e92d41a11df14",
+    "processed_sha256": "d074d8b72ffdfdc90e3aaf2189fed258a0261ed209eb8c3e90a17a8713db4243",
+    "records": 26304,
+    "feature_count": 17,
+    "columns": [
+        "timestamp",
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "day_of_week",
+        "month",
+        "day_of_year",
+        "is_weekend",
+        "season",
+        "heating_degree",
+        "cooling_degree",
+        "hour_sin",
+        "hour_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "month_sin",
+        "month_cos"
+    ],
+    "timezone": "Asia/Kolkata",
+    "heating_balance_temp_c": 18.0,
+    "cooling_balance_temp_c": 24.0,
+    "processed_at_utc": "2026-12-17T07:46:24.285503+00:00",
+    "validation_status": "passed",
+    "energy_measurements_included": false,
+    "season_mapping": {
+        "winter": [
+            12,
+            1,
+            2
+        ],
+        "summer": [
+            3,
+            4,
+            5,
+            6
+        ],
+        "monsoon": [
+            7,
+            8,
+            9
+        ],
+        "autumn": [
+            10,
+            11
+        ]
+    }
+}

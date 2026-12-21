@@ -1,0 +1,83 @@
+{
+    "schema_version": "1.0",
+    "model_version": "1.0.0-multiregion",
+    "quantile": 0.95,
+    "margins_kw": {
+        "ml": 2.902,
+        "seasonal_naive": 5.3179
+    },
+    "global_margins_kw": {
+        "ml": 2.902,
+        "seasonal_naive": 5.3179
+    },
+    "conservative_fallback_margins_kw": {
+        "ml": 3.6065,
+        "seasonal_naive": 6.4436
+    },
+    "regional_margins_kw": {
+        "jaipur": {
+            "ml": 2.445,
+            "seasonal_naive": 5.6456
+        },
+        "new_delhi": {
+            "ml": 3.6065,
+            "seasonal_naive": 6.4436
+        },
+        "shimla": {
+            "ml": 2.7004,
+            "seasonal_naive": 5.585
+        },
+        "srinagar": {
+            "ml": 2.9747,
+            "seasonal_naive": 5.5497
+        },
+        "mumbai": {
+            "ml": 3.0597,
+            "seasonal_naive": 4.3772
+        },
+        "bengaluru": {
+            "ml": 1.9866,
+            "seasonal_naive": 4.0368
+        }
+    },
+    "calibration_coverage": {
+        "global": {
+            "ml": 0.95,
+            "seasonal_naive": 0.95
+        },
+        "regional": {
+            "jaipur": {
+                "ml": 0.9499,
+                "seasonal_naive": 0.9499
+            },
+            "new_delhi": {
+                "ml": 0.9499,
+                "seasonal_naive": 0.9499
+            },
+            "shimla": {
+                "ml": 0.9499,
+                "seasonal_naive": 0.9504
+            },
+            "srinagar": {
+                "ml": 0.9499,
+                "seasonal_naive": 0.9499
+            },
+            "mumbai": {
+                "ml": 0.9499,
+                "seasonal_naive": 0.9499
+            },
+            "bengaluru": {
+                "ml": 0.9499,
+                "seasonal_naive": 0.9499
+            }
+        }
+    },
+    "fallback_policy": "Known facilities resolve regional margins when calibrated; unseen or unknown facilities fall back to conservative_fallback_margins_kw (max across global and calibrated regional margins). Coverage is empirical and is not guaranteed for unseen locations.",
+    "calibration_period": {
+        "origin_count_total": 978,
+        "slot_sample_count_total": 23472,
+        "stride_hours": 12
+    },
+    "dataset_sha256": "dbfeca6f83450dcfb5f6b6bb21e30428541e543a40fe38ea2c2062ff83eb817e",
+    "calibrated_at_utc": "2026-12-17T07:59:15.745999+00:00"
+}

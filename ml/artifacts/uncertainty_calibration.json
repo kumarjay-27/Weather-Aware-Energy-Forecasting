@@ -1,0 +1,23 @@
+{
+    "schema_version": "1.0",
+    "model_version": "1.0.0",
+    "quantile": 0.95,
+    "margins_kw": {
+        "ml": 2.6766,
+        "seasonal_naive": 5.6228
+    },
+    "calibration_coverage": {
+        "ml": 0.95,
+        "seasonal_naive": 0.95
+    },
+    "calibration_period": {
+        "start": "2025-04-29 08:00:00+05:30",
+        "end": "2025-07-20 12:00:00+05:30",
+        "origin_count": 325,
+        "slot_sample_count": 7800,
+        "stride_hours": 6
+    },
+    "dataset_sha256": "4a877769d749e514730f5aff425ee8d6b02e7b3c6d15c8e0675045f304857db5",
+    "calibrated_at_utc": "2026-12-17T07:46:47.700056+00:00",
+    "interpretation_note": "Empirical quantile calibration over historical validation residuals; it provides a calibrated historical upper margin and does not represent a mathematical guarantee of future coverage under distribution shift."
+}
